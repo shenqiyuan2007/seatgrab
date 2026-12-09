@@ -1,0 +1,31 @@
+# 依赖
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 配置与密钥
+.env
+.env.local
+*.env
+
+# 数据与日志
+data/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# 用户凭证（绝对不要提交）
+captured.json
+ui_dump_*.xml
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
